@@ -3,70 +3,138 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f8fb">
-  <meta name="description" content="Connect AI agents to the tools your team already uses with one dependable integration layer.">
-  <title>Linklayer — Give AI agents the tools to get things done</title>
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="Everyday objects, thoughtfully chosen. Shop useful, well-made things for home and life.">
+  <title>Good Goods — Useful things, made to last</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
+  <div class="announcement">A little more good in your day <span>—</span> free shipping on orders over $75</div>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Linklayer home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>linklayer</a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <a class="brand" href="#top" aria-label="Good Goods home"><span class="brand-mark" aria-hidden="true">g.</span> good goods</a>
     <nav class="main-nav" id="main-nav" aria-label="Main navigation">
-      <a href="#platform">Platform</a><a href="#integrations">Integrations</a><a href="#developers">Developers</a>
-      <a class="nav-login" href="mailto:hello@linklayer.dev">Talk to us</a>
-      <a class="button button-dark nav-cta" href="#get-started">Get started <span aria-hidden="true">↗</span></a>
+      <a href="#shop">Shop all</a>
+      <a href="#shop" data-category-link="Home">Home</a>
+      <a href="#shop" data-category-link="Everyday">Everyday</a>
+      <a href="#story">Our story</a>
     </nav>
+    <div class="header-actions">
+      <button class="icon-button search-button" type="button" aria-label="Search products" title="Search products"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg></button>
+      <button class="cart-button" type="button" aria-label="Open shopping bag">Bag <span class="cart-count" aria-live="polite">0</span></button>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
+    </div>
+    <form class="search-panel" hidden role="search">
+      <label class="visually-hidden" for="product-search">Search products</label>
+      <input id="product-search" type="search" placeholder="Search the shop">
+      <button type="submit" aria-label="Submit product search">→</button>
+    </form>
   </header>
 
   <main id="top">
-    <section class="hero wrap">
+    <section class="hero">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse-dot"></span> THE CONNECTIVE LAYER FOR AI</div>
-        <h1>Give your AI<br>the <span class="underline-accent">tools</span> to get<br>things done.</h1>
-        <p class="hero-intro">One secure, reliable way to connect AI agents to the apps your team already relies on. Less glue code. More useful work.</p>
-        <div class="hero-actions"><a class="button button-dark" href="#get-started">Build with Linklayer <span aria-hidden="true">↗</span></a><a class="text-link" href="#platform">Explore the platform <span aria-hidden="true">↓</span></a></div>
-        <div class="hero-proof"><div class="avatar-stack" aria-hidden="true"><span>A</span><span>M</span><span>J</span><span>+</span></div><span>Built for teams shipping<br><strong>real-world AI agents</strong></span></div>
+        <p class="eyebrow"><span class="eyebrow-line"></span> A SMALL SHOP FOR EVERYDAY LIVING</p>
+        <h1>Good things.<br><em>Good days.</em></h1>
+        <p class="hero-intro">Useful, beautiful objects for the everyday. Thoughtfully picked, made to be kept.</p>
+        <a class="button button-dark" href="#shop">Find your everyday <span aria-hidden="true">↘</span></a>
+        <div class="hero-note"><span class="note-star" aria-hidden="true">✳</span> Considered goods, no complicated stuff.</div>
       </div>
-      <div class="hero-visual" aria-label="Illustration of an AI agent connected to workplace apps">
-        <div class="visual-glow"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="connector connector-a"></div><div class="connector connector-b"></div><div class="connector connector-c"></div><div class="connector connector-d"></div>
-        <div class="app-tile app-mail"><span class="app-icon icon-mail">✉</span><span>Mail</span></div>
-        <div class="app-tile app-chat"><span class="app-icon icon-chat">▰</span><span>Chat</span></div>
-        <div class="app-tile app-calendar"><span class="app-icon icon-calendar">▦</span><span>Calendar</span></div>
-        <div class="app-tile app-crm"><span class="app-icon icon-crm">◈</span><span>CRM</span></div>
-        <div class="agent-card"><div class="agent-top"><span class="agent-symbol">✳</span><span class="live-label"><i></i> AGENT ONLINE</span></div><h3>Research assistant</h3><p>Ready to take action across your workspace.</p><div class="agent-divider"></div><div class="agent-task"><span class="task-check">✓</span><span>Scheduled a follow-up</span><span class="task-time">now</span></div><div class="agent-task"><span class="task-check">✓</span><span>Updated the account</span><span class="task-time">now</span></div></div>
-        <div class="floating-note"><span class="note-icon">↗</span><span><strong>One integration layer</strong><br>Every tool, one connection</span></div>
-        <div class="visual-caption">YOUR AGENT, WORKING EVERYWHERE <span>01 — 04</span></div>
+      <div class="hero-image" role="img" aria-label="Warm, sunlit living room with simple, thoughtful home goods">
+        <div class="image-label"><span>THE SLOW MORNING EDIT</span><span>№ 01</span></div>
+        <span class="hero-sticker" aria-hidden="true">made for<br>every day <b>✳</b></span>
       </div>
     </section>
 
-    <section class="integrations-band" id="integrations"><div class="wrap integrations-inner"><p>PLAYS WELL WITH YOUR STACK</p><div class="integration-list" aria-label="Example app categories"><span><b class="stack-glyph glyph-work">◉</b> Workspace</span><span><b class="stack-glyph glyph-chat">▰</b> Team chat</span><span><b class="stack-glyph glyph-data">◈</b> Customer data</span><span><b class="stack-glyph glyph-calendar">▦</b> Scheduling</span><span><b class="stack-glyph glyph-files">▤</b> Cloud files</span><span class="more-tools">+ hundreds more</span></div></div></section>
-
-    <section class="platform-section wrap" id="platform">
-      <div class="section-heading"><div><div class="eyebrow">A BETTER WAY TO CONNECT</div><h2>From fragile scripts<br>to <span class="serif-accent">flowing work.</span></h2></div><p>Give every agent a dependable path to the tools and data it needs—without building a new integration from scratch.</p></div>
-      <div class="feature-grid">
-        <article class="feature-card feature-primary"><div class="feature-art connection-art"><div class="art-node node-ai">✳</div><div class="art-line art-line-one"></div><div class="art-line art-line-two"></div><div class="art-node node-tool">◈</div><div class="art-node node-tool node-tool-small">▤</div><div class="art-pill">ONE API <span>↔</span> YOUR STACK</div></div><div class="feature-copy"><span class="feature-number">01 / CONNECT</span><h3>One path to every tool.</h3><p>Replace one-off connectors with a unified interface for the services your agents use every day.</p></div></article>
-        <article class="feature-card feature-secondary"><div class="feature-art shield-art"><div class="shield-shape"><span>✓</span></div><div class="shield-orbit"></div><div class="shield-label label-left">SCOPED ACCESS</div><div class="shield-label label-right">AUDIT READY</div></div><div class="feature-copy"><span class="feature-number">02 / CONTROL</span><h3>Built for trust.</h3><p>Set clear permissions, keep credentials protected, and know what your agents did and when.</p></div></article>
-        <article class="feature-card feature-secondary"><div class="feature-art flow-art"><div class="flow-row"><span class="flow-icon">✳</span><span class="flow-text"><b>Find the account</b><small>customer data</small></span><span class="flow-status">DONE</span></div><div class="flow-row"><span class="flow-icon flow-icon-lime">↗</span><span class="flow-text"><b>Write a summary</b><small>team workspace</small></span><span class="flow-status">DONE</span></div><div class="flow-row"><span class="flow-icon flow-icon-purple">▦</span><span class="flow-text"><b>Set a reminder</b><small>calendar</small></span><span class="flow-status flow-running">LIVE</span></div></div><div class="feature-copy"><span class="feature-number">03 / SHIP</span><h3>Make actions happen.</h3><p>Let agents move beyond answers and complete useful, multi-step work across your systems.</p></div></article>
+    <section class="shop-section" id="shop">
+      <div class="shop-heading">
+        <div><p class="eyebrow">THE GOOD STUFF</p><h2>Find your new <em>favorite.</em></h2></div>
+        <p class="shop-description">A few really good things for home, work, and everywhere in between.</p>
       </div>
+      <div class="shop-toolbar">
+        <div class="filters" role="group" aria-label="Filter products by category">
+          <button class="filter-button is-active" type="button" data-filter="All" aria-pressed="true">Everything <span>06</span></button>
+          <button class="filter-button" type="button" data-filter="Home" aria-pressed="false">Home</button>
+          <button class="filter-button" type="button" data-filter="Everyday" aria-pressed="false">Everyday</button>
+          <button class="filter-button" type="button" data-filter="Accessories" aria-pressed="false">Accessories</button>
+        </div>
+        <label class="sort-label" for="sort-products">Sort by
+          <select id="sort-products" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="price-low">Price: low to high</option>
+            <option value="price-high">Price: high to low</option>
+          </select>
+        </label>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite">
+        <article class="product-card" data-id="stoneware-mug" data-name="Sunday stoneware mug" data-price="28" data-category="Home" data-image="assets/mug.svg">
+          <div class="product-image image-mug"><img src="assets/mug.svg" alt="Handmade cream ceramic mug" loading="lazy"><span class="product-tag">Bestseller</span><button class="quick-add" type="button" aria-label="Add Sunday stoneware mug to bag">+</button></div>
+          <div class="product-info"><div><p class="product-category">HOME · CERAMICS</p><h3>Sunday stoneware mug</h3></div><span class="product-price">$28</span></div>
+          <p class="product-detail">A favorite for the first cup.</p>
+        </article>
+        <article class="product-card" data-id="everyday-tote" data-name="Carry-all canvas tote" data-price="36" data-category="Everyday" data-image="assets/tote.svg">
+          <div class="product-image image-tote"><img src="assets/tote.svg" alt="Durable everyday canvas tote bag" loading="lazy"><button class="quick-add" type="button" aria-label="Add Carry-all canvas tote to bag">+</button></div>
+          <div class="product-info"><div><p class="product-category">EVERYDAY · BAGS</p><h3>Carry-all canvas tote</h3></div><span class="product-price">$36</span></div>
+          <p class="product-detail">Room for the little (and big) things.</p>
+        </article>
+        <article class="product-card" data-id="soft-throw" data-name="The Sunday throw" data-price="68" data-category="Home" data-image="assets/throw.svg">
+          <div class="product-image image-throw"><img src="assets/throw.svg" alt="Soft neutral throw in a cozy living room" loading="lazy"><span class="product-tag">Just in</span><button class="quick-add" type="button" aria-label="Add The Sunday throw to bag">+</button></div>
+          <div class="product-info"><div><p class="product-category">HOME · TEXTILES</p><h3>The Sunday throw</h3></div><span class="product-price">$68</span></div>
+          <p class="product-detail">Soft, warm, and always within reach.</p>
+        </article>
+        <article class="product-card" data-id="daily-bottle" data-name="Good day water bottle" data-price="32" data-category="Everyday" data-image="assets/bottle.svg">
+          <div class="product-image image-bottle"><img src="assets/bottle.svg" alt="Reusable stainless steel water bottle" loading="lazy"><button class="quick-add" type="button" aria-label="Add Good day water bottle to bag">+</button></div>
+          <div class="product-info"><div><p class="product-category">EVERYDAY · ON THE GO</p><h3>Good day water bottle</h3></div><span class="product-price">$32</span></div>
+          <p class="product-detail">A little reminder to take a sip.</p>
+        </article>
+        <article class="product-card" data-id="little-vase" data-name="Little Sunday vase" data-price="42" data-category="Home" data-image="assets/vase.svg">
+          <div class="product-image image-vase"><img src="assets/vase.svg" alt="Sculptural handmade ceramic vase" loading="lazy"><button class="quick-add" type="button" aria-label="Add Little Sunday vase to bag">+</button></div>
+          <div class="product-info"><div><p class="product-category">HOME · DECOR</p><h3>Little Sunday vase</h3></div><span class="product-price">$42</span></div>
+          <p class="product-detail">For one stem or a whole bunch.</p>
+        </article>
+        <article class="product-card" data-id="daily-cap" data-name="Out-the-door cap" data-price="30" data-category="Accessories" data-image="assets/cap.svg">
+          <div class="product-image image-cap"><img src="assets/cap.svg" alt="Classic neutral baseball cap" loading="lazy"><button class="quick-add" type="button" aria-label="Add Out-the-door cap to bag">+</button></div>
+          <div class="product-info"><div><p class="product-category">ACCESSORIES · GOING OUT</p><h3>Out-the-door cap</h3></div><span class="product-price">$30</span></div>
+          <p class="product-detail">Bad hair day? Never heard of her.</p>
+        </article>
+      </div>
+      <p class="empty-products" hidden>No finds in this collection just yet.</p>
     </section>
 
-    <section class="developer-section" id="developers"><div class="wrap developer-grid"><div class="developer-copy"><div class="eyebrow">MADE FOR BUILDERS</div><h2>Go from idea<br>to <span class="serif-accent">action.</span></h2><p>A clean developer experience for adding real-world capabilities to the AI products you’re building.</p><a class="button button-light" href="#get-started">Start building <span aria-hidden="true">↗</span></a><div class="developer-meta"><span><i></i> No infrastructure to manage</span><span><i></i> Ship at your own pace</span></div></div><div class="code-window"><div class="code-top"><span class="window-dots"><i></i><i></i><i></i></span><span>agent.ts</span><button class="copy-button" type="button" aria-label="Copy code example">Copy</button></div><pre><code><span class="code-muted">// Give your agent the ability to act</span>
-<span class="code-purple">const</span> agent = <span class="code-blue">createAgent</span>({
-  tools: <span class="code-purple">await</span> linklayer.<span class="code-blue">tools</span>({
-    apps: [<span class="code-green">"workspace"</span>, <span class="code-green">"team-chat"</span>],
-    actions: [<span class="code-green">"search"</span>, <span class="code-green">"create"</span>]
-  })
-});
+    <section class="story-section" id="story">
+      <div class="story-photo" role="img" aria-label="Sunlight on handmade ceramic tableware"></div>
+      <div class="story-copy"><p class="eyebrow">A NOTE FROM US</p><h2>Less, but <em>better.</em></h2><p>We think the things we use every day should feel a little special. So we look for useful, well-made pieces with thoughtful details—and bring our favorites together in one small shop.</p><a class="text-link" href="#shop">A few good things, picked with care <span aria-hidden="true">↗</span></a></div>
+    </section>
 
-<span class="code-purple">const</span> result = <span class="code-purple">await</span> agent.<span class="code-blue">run</span>(
-  <span class="code-green">"Summarize the account and share it"</span>
-);</code></pre><div class="code-footer"><span><i></i> Connected and ready</span><span>JavaScript</span></div></div></div></section>
-
-    <section class="closing-section wrap" id="get-started"><div class="closing-card"><div class="closing-orb" aria-hidden="true"></div><div class="eyebrow">YOUR NEXT BUILD STARTS HERE</div><h2>Let your agents<br><span class="serif-accent">get to work.</span></h2><p>Build connected AI experiences with a foundation made for action.</p><a class="button button-dark" href="mailto:hello@linklayer.dev?subject=Let's%20build%20with%20Linklayer">Let’s talk <span aria-hidden="true">↗</span></a><div class="closing-spark" aria-hidden="true">✳</div></div></section>
+    <section class="newsletter">
+      <span class="newsletter-spark" aria-hidden="true">✳</span>
+      <p class="eyebrow">OCCASIONAL GOOD NEWS</p>
+      <h2>A good thing in your <em>inbox.</em></h2>
+      <p>New finds, little notes, and the occasional excuse to treat yourself.</p>
+      <form class="newsletter-form">
+        <label class="visually-hidden" for="email-address">Email address</label>
+        <input id="email-address" name="email" type="email" placeholder="Your email address" required>
+        <button type="submit" aria-label="Sign up for the newsletter">Count me in <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="newsletter-message" aria-live="polite"></p>
+    </section>
   </main>
-  <footer class="site-footer wrap"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>linklayer</a><p>Thoughtful connections for a more capable AI.</p><span>© <span id="year"></span> Linklayer</span></footer>
+
+  <footer class="site-footer">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">g.</span> good goods</a>
+    <p>A little more good in your day.</p>
+    <span>© <span id="year"></span> Good Goods. Made for everyday.</span>
+  </footer>
+
+  <div class="drawer-backdrop" hidden></div>
+  <aside class="cart-drawer" aria-label="Shopping bag" aria-modal="true" role="dialog" aria-hidden="true" inert>
+    <div class="drawer-header"><div><p class="eyebrow">YOUR GOOD FINDS</p><h2>Your bag <span class="drawer-count">(0)</span></h2></div><button class="icon-button close-cart" type="button" aria-label="Close shopping bag">×</button></div>
+    <div class="shipping-progress"></div>
+    <div class="cart-items"></div>
+    <p class="cart-empty">Your bag is looking a little lonely.<br><a href="#shop">Find something good →</a></p>
+    <div class="cart-footer"><div class="subtotal-row"><span>Subtotal</span><strong>$0.00</strong></div><p>Shipping and any discounts are calculated at checkout.</p><button class="checkout-button" type="button">Continue to checkout <span aria-hidden="true">↗</span></button><span class="checkout-note">Demo store · checkout is not connected</span></div>
+  </aside>
+  <div class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e2ddd0"/><stop offset="1" stop-color="#f0eee5"/></linearGradient>
+    <linearGradient id="fabric" x2=".8" y2="1"><stop stop-color="#77866a"/><stop offset="1" stop-color="#455742"/></linearGradient>
+    <filter id="shadow" x="-.4" y="-.4" width="1.8" height="1.8"><feGaussianBlur stdDeviation="21"/></filter>
+  </defs>
+  <rect width="800" height="900" fill="url(#bg)"/>
+  <circle cx="612" cy="204" r="127" fill="#f4e9cb" opacity=".7"/>
+  <path d="M0 659h800v241H0z" fill="#b9ad97"/>
+  <ellipse cx="406" cy="672" rx="252" ry="43" fill="#453e34" opacity=".2" filter="url(#shadow)"/>
+  <path d="M190 487q12-195 211-195 175 0 209 195-131-69-420 0z" fill="url(#fabric)"/>
+  <path d="M401 294q-17 113-7 190m-5-163q-89 14-140 104m145-104q90 17 140 104" fill="none" stroke="#9eaa8f" stroke-width="5" opacity=".65"/>
+  <path d="M190 485q204-57 421 0 61 19 64 58-6 26-54 32-234-17-470 3-56-8-50-39 4-37 89-54z" fill="#53664f"/>
+  <path d="M221 504q193-40 370 2" fill="none" stroke="#9eaa8f" stroke-width="5" opacity=".65"/>
+  <path d="M397 334v127" stroke="#9eaa8f" stroke-width="4" opacity=".5"/>
+  <path d="M187 566q228-28 451 2" fill="none" stroke="#3a4b39" stroke-width="7" opacity=".5"/>
+</svg>

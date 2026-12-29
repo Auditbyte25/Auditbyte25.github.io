@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#dcd6c8"/><stop offset="1" stop-color="#eee9dd"/></linearGradient>
+    <linearGradient id="clay" x2=".9" y2=".9"><stop stop-color="#d2b88e"/><stop offset=".45" stop-color="#b5976e"/><stop offset="1" stop-color="#8f7757"/></linearGradient>
+    <filter id="shadow" x="-.4" y="-.4" width="1.8" height="1.8"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="800" height="900" fill="url(#bg)"/>
+  <path d="M0 662h800v238H0z" fill="#b0a38b"/>
+  <path d="M77 91h208v571H77z" fill="#eee7da" opacity=".5"/>
+  <path d="M280 91h12v571h-12z" fill="#9d927c" opacity=".38"/>
+  <ellipse cx="416" cy="701" rx="176" ry="37" fill="#4a4034" opacity=".22" filter="url(#shadow)"/>
+  <path d="M350 337q-8-72 0-118h111q8 46 0 118 18 42 46 94 32 60 14 150-14 76-100 82h-31q-86-6-100-82-18-90 14-150 28-52 46-94z" fill="url(#clay)"/>
+  <path d="M349 220q2-17 19-17h83q17 0 19 17v30q-60 17-121 0z" fill="#927957"/>
+  <ellipse cx="410" cy="222" rx="58" ry="12" fill="#ddc9a7"/>
+  <path d="M332 457q71 29 156 0m-170 42q93 36 183 4m-180 62q83 28 178 1m-152 71q66 17 130-4" fill="none" stroke="#dec8a3" stroke-width="6" opacity=".42"/>
+  <path d="M400 203q-10-89-68-143m68 144q14-105 70-153m-69 152q-4-109 4-168" fill="none" stroke="#65735b" stroke-width="6"/>
+  <path d="M333 85q-34-27-48-57 43 2 65 34m119 2q24-40 57-50-8 39-41 64m-126-18q-44-10-63-38 41-15 73 18m-10 4q-3-43 21-72 25 35 9 75" fill="#879477"/>
+</svg>

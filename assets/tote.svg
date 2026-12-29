@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+  <defs>
+    <linearGradient id="bg" x2=".9" y2="1"><stop stop-color="#d8d1c4"/><stop offset="1" stop-color="#f1ede4"/></linearGradient>
+    <linearGradient id="canvas" x2="1" y2=".7"><stop stop-color="#ddc9a8"/><stop offset=".5" stop-color="#c6ae88"/><stop offset="1" stop-color="#ad946e"/></linearGradient>
+    <filter id="shadow" x="-.4" y="-.4" width="1.8" height="1.8"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+  <rect width="800" height="900" fill="url(#bg)"/>
+  <path d="M0 660h800v240H0z" fill="#a99b84"/>
+  <path d="M92 0h210v660H92z" fill="#e9e1d2" opacity=".45"/>
+  <path d="M302 0h14v660h-14z" fill="#b4a890" opacity=".4"/>
+  <ellipse cx="398" cy="681" rx="226" ry="45" fill="#534b3e" opacity=".23" filter="url(#shadow)"/>
+  <path d="M261 330q4-110 126-110t127 110" fill="none" stroke="#8f7958" stroke-width="26"/>
+  <path d="M261 330q4-110 126-110t127 110" fill="none" stroke="#e0cfb1" stroke-width="13"/>
+  <path d="M183 332q4-21 27-21h354q23 0 27 21l-37 301q-5 40-44 45H264q-39-5-44-45z" fill="url(#canvas)"/>
+  <path d="M194 356h386M220 607q180 26 333 0" fill="none" stroke="#ead9ba" stroke-width="8" opacity=".55"/>
+  <path d="M360 420h83v65h-83z" rx="4" fill="#526149" opacity=".9"/>
+  <text x="401" y="459" text-anchor="middle" fill="#f0ebdf" font-family="Georgia,serif" font-size="21" font-style="italic">good day</text>
+  <path d="M245 370v220m300-220v220" stroke="#997e59" stroke-width="2" opacity=".28"/>
+</svg>
